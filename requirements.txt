@@ -1,4 +1,2 @@
-aiogram==3.*
-SQLAlchemy==2.*
-asyncpg
-python-dotenv
+aiogram>=3.4.1,<4
+python-dotenv>=1.0.0

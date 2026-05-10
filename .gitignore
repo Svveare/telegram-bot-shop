@@ -1,24 +1,4 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Virtual environment
-venv/
-.venv/
-
-# Environment variables
 .env
-
-# VS Code
-.vscode/
-
-# Logs
-*.log
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# PostgreSQL
-*.sqlite3
+/data/
+__pycache__/
+*.pyc
